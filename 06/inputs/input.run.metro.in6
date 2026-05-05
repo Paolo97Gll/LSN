@@ -1,0 +1,23 @@
+10
+1.5
+50
+1
+0
+1
+50
+3000
+0
+2000
+0
+
+  ReadInput >> primes_line;
+  ReadInput >> temp;
+  ReadInput >> nspin;
+  ReadInput >> J;
+  ReadInput >> h;
+  ReadInput >> metro;
+  ReadInput >> nblk;
+  ReadInput >> nstep;
+  ReadInput >> compute_eq;
+  ReadInput >> eqsteps;
+  ReadInput >> restart;

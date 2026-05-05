@@ -1,0 +1,27 @@
+3
+07.4-nve_liquid_eq
+0
+0
+1.99
+108
+0.8
+2.5
+0.0005
+50000
+1
+0
+0
+
+  ReadInput >> primes_line;
+  ReadInput >> output_name;
+  ReadInput >> iNVET; 0=MD(NVE) 1=MC(NVT)
+  ReadInput >> restart;
+  ReadInput >> temp;
+  ReadInput >> npart;
+  ReadInput >> rho;
+  ReadInput >> rcut;
+  ReadInput >> delta;
+  ReadInput >> nblk;
+  ReadInput >> nstep;
+  ReadInput >> eqsteps;
+  ReadInput >> compute g(r);

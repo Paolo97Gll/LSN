@@ -1,0 +1,27 @@
+3
+07.4-nvt_gas
+1
+0
+1.2
+108
+0.05
+5
+2.5
+125
+4000
+500
+1
+
+  ReadInput >> primes_line;
+  ReadInput >> output_name;
+  ReadInput >> iNVET; 0=MD(NVE) 1=MC(NVT)
+  ReadInput >> restart;
+  ReadInput >> temp;
+  ReadInput >> npart;
+  ReadInput >> rho;
+  ReadInput >> rcut;
+  ReadInput >> delta;
+  ReadInput >> nblk;
+  ReadInput >> nstep;
+  ReadInput >> eqsteps;
+  ReadInput >> compute g(r);

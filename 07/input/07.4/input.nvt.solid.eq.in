@@ -1,0 +1,27 @@
+3
+07.4-nvt_solid_eq
+1
+0
+0.8
+108
+1.1
+2.2
+0.11
+1500
+1
+0
+0
+
+  ReadInput >> primes_line;
+  ReadInput >> output_name;
+  ReadInput >> iNVET; 0=MD(NVE) 1=MC(NVT)
+  ReadInput >> restart;
+  ReadInput >> temp;
+  ReadInput >> npart;
+  ReadInput >> rho;
+  ReadInput >> rcut;
+  ReadInput >> delta;
+  ReadInput >> nblk;
+  ReadInput >> nstep;
+  ReadInput >> eqsteps;
+  ReadInput >> compute g(r);
